@@ -1,12 +1,12 @@
-\# Avish AI
+# Avish AI
 
 
 
-\*\*An AI-powered message assistant that started as a joke and turned into a hands-on automation project.\*\*
+**An AI-powered message assistant that started as a joke and turned into a hands-on automation project.**
 
 
 
-\## The idea behind it
+## The idea behind it
 
 
 
@@ -14,7 +14,7 @@ This project started as a joke.
 
 
 
-I have a friend whose replies to text messages can sometimes sound so artificial that I started calling him an AI. Eventually, I thought: \*What if I actually made an AI website that does what he does?\*
+I have a friend whose replies to text messages can sometimes sound so artificial that I started calling him an AI. Eventually, I thought: *What if I actually made an AI website that does what he does?*
 
 
 
@@ -22,7 +22,7 @@ The idea was simple: I wanted to build a website where I could type a question o
 
 
 
-At the same time, I wanted to get hands-on experience with \*\*n8n\*\* and become more familiar with workflow automation. Rather than building another generic tutorial project, I thought this would be a fun way to learn by making something ridiculous but functional.
+At the same time, I wanted to get hands-on experience with **n8n** and become more familiar with workflow automation. Rather than building another generic tutorial project, I thought this would be a fun way to learn by making something ridiculous but functional.
 
 
 
@@ -34,7 +34,7 @@ And that's how Avish AI happened.
 
 
 
-\## What it does
+## What it does
 
 
 
@@ -54,7 +54,7 @@ In other words, it lets me outsource questionable advice from my friend as an AI
 
 
 
-\## How it works
+## How it works
 
 
 
@@ -80,7 +80,7 @@ flowchart TD
 
 
 
-\## Technologies I used
+## Technologies I used
 
 
 
@@ -106,7 +106,7 @@ flowchart TD
 
 
 
-\## What I learned
+## What I learned
 
 
 
@@ -118,25 +118,25 @@ Some of the things I worked on:
 
 
 
-\- Building and connecting n8n workflows.
+- Building and connecting n8n workflows.
 
-\- Sending and receiving data through webhooks.
+- Sending and receiving data through webhooks.
 
-\- Making HTTP requests between different services.
+- Making HTTP requests between different services.
 
-\- Running a local language model through LM Studio.
+- Running a local language model through LM Studio.
 
-\- Connecting a JavaScript frontend to an automation workflow.
+- Connecting a JavaScript frontend to an automation workflow.
 
-\- Building a Python Flask API.
+- Building a Python Flask API.
 
-\- Using API token authentication to protect backend requests.
+- Using API token authentication to protect backend requests.
 
-\- Automating browser interactions with Playwright.
+- Automating browser interactions with Playwright.
 
-\- Managing environment variables and keeping private configuration out of a public GitHub repository.
+- Managing environment variables and keeping private configuration out of a public GitHub repository.
 
-\- Debugging issues across multiple services rather than looking at each component in isolation.
+- Debugging issues across multiple services rather than looking at each component in isolation.
 
 
 
@@ -144,7 +144,7 @@ One of the more interesting parts was getting all the separate components to com
 
 
 
-\## Project structure
+## Project structure
 
 
 
@@ -152,57 +152,57 @@ One of the more interesting parts was getting all the separate components to com
 
 avish-ai/
 
-├── app.py
+â”œâ”€â”€ app.py
 
-├── whatsapp.py
+â”œâ”€â”€ whatsapp.py
 
-├── index.html
+â”œâ”€â”€ index.html
 
-├── script.js
+â”œâ”€â”€ script.js
 
-├── style.css
+â”œâ”€â”€ style.css
 
-├── requirements.txt
+â”œâ”€â”€ requirements.txt
 
-├── .env.example
+â”œâ”€â”€ .env.example
 
-├── config.example.js
+â”œâ”€â”€ config.example.js
 
-├── .gitignore
+â”œâ”€â”€ .gitignore
 
-└── README.md
+â””â”€â”€ README.md
 
 ```
 
 
 
-\## Running the project
+## Running the project
 
 
 
-\### Requirements
+### Requirements
 
 
 
-\- Windows
+- Windows
 
-\- Python 3.10 or later
+- Python 3.10 or later
 
-\- Git
+- Git
 
-\- Docker Desktop
+- Docker Desktop
 
-\- n8n
+- n8n
 
-\- LM Studio
+- LM Studio
 
-\- A compatible local language model
+- A compatible local language model
 
-\- A WhatsApp account
+- A WhatsApp account
 
 
 
-\### 1. Clone the repository
+### 1. Clone the repository
 
 
 
@@ -216,7 +216,7 @@ cd avish-ai
 
 
 
-\### 2. Set up Python
+### 2. Set up Python
 
 
 
@@ -234,7 +234,7 @@ python -m playwright install chromium
 
 
 
-\### 3. Configure environment variables
+### 3. Configure environment variables
 
 
 
@@ -268,7 +268,7 @@ Generate a strong random token. The same token must be configured in the n8n HTT
 
 
 
-\### 4. Configure the website
+### 4. Configure the website
 
 
 
@@ -288,7 +288,7 @@ Edit `config.js` and enter your n8n Production Webhook URL.
 
 
 
-\### 5. Set up LM Studio
+### 5. Set up LM Studio
 
 
 
@@ -306,7 +306,7 @@ When n8n runs inside Docker Desktop, use `host.docker.internal` to reach service
 
 
 
-\### 6. Set up n8n
+### 6. Set up n8n
 
 
 
@@ -328,7 +328,7 @@ Configure the Flask request:
 
 
 
-\*\*URL\*\*
+**URL**
 
 
 
@@ -340,11 +340,11 @@ http://host.docker.internal:5000/receive
 
 
 
-\*\*Method:\*\* POST
+**Method:** POST
 
 
 
-\*\*Header\*\*
+**Header**
 
 
 
@@ -356,7 +356,7 @@ Authorization: Bearer YOUR\_RANDOM\_SECRET\_TOKEN
 
 
 
-\*\*JSON body\*\*
+**JSON body**
 
 
 
@@ -376,7 +376,7 @@ Replace `GENERATED\_REPLY` with the generated response from your workflow.
 
 
 
-\### 7. Start the Python backend
+### 7. Start the Python backend
 
 
 
@@ -404,7 +404,7 @@ http://localhost:5000/health
 
 
 
-\### 8. Start the website
+### 8. Start the website
 
 
 
@@ -420,15 +420,15 @@ py -m http.server 8000
 
 
 
-\# Avish AI
+# Avish AI
 
 
 
-\*\*An AI-powered message assistant that started as a joke and turned into a hands-on automation project.\*\*
+**An AI-powered message assistant that started as a joke and turned into a hands-on automation project.**
 
 
 
-\## The idea behind it
+## The idea behind it
 
 
 
@@ -436,7 +436,7 @@ This project started as a joke.
 
 
 
-I have a friend whose replies to text messages can sometimes sound so artificial that I started calling him an AI. Eventually, I thought: \*What if I actually made an AI website that does what he does?\*
+I have a friend whose replies to text messages can sometimes sound so artificial that I started calling him an AI. Eventually, I thought: *What if I actually made an AI website that does what he does?*
 
 
 
@@ -444,7 +444,7 @@ The idea was simple: I wanted to build a website where I could type a question o
 
 
 
-At the same time, I wanted to get hands-on experience with \*\*n8n\*\* and become more familiar with workflow automation. Rather than building another generic tutorial project, I thought this would be a fun way to learn by making something ridiculous but functional.
+At the same time, I wanted to get hands-on experience with **n8n** and become more familiar with workflow automation. Rather than building another generic tutorial project, I thought this would be a fun way to learn by making something ridiculous but functional.
 
 
 
@@ -456,7 +456,7 @@ And that's how Avish AI happened.
 
 
 
-\## What it does
+## What it does
 
 
 
@@ -476,7 +476,7 @@ In other words, it lets me outsource questionable advice to an AI pretending to 
 
 
 
-\## How it works
+## How it works
 
 
 
@@ -502,7 +502,7 @@ flowchart TD
 
 
 
-\## Technologies I used
+## Technologies I used
 
 
 
@@ -528,7 +528,7 @@ flowchart TD
 
 
 
-\## What I learned
+## What I learned
 
 
 
@@ -540,25 +540,25 @@ Some of the things I worked on:
 
 
 
-\- Building and connecting n8n workflows.
+- Building and connecting n8n workflows.
 
-\- Sending and receiving data through webhooks.
+- Sending and receiving data through webhooks.
 
-\- Making HTTP requests between different services.
+- Making HTTP requests between different services.
 
-\- Running a local language model through LM Studio.
+- Running a local language model through LM Studio.
 
-\- Connecting a JavaScript frontend to an automation workflow.
+- Connecting a JavaScript frontend to an automation workflow.
 
-\- Building a Python Flask API.
+- Building a Python Flask API.
 
-\- Using API token authentication to protect backend requests.
+- Using API token authentication to protect backend requests.
 
-\- Automating browser interactions with Playwright.
+- Automating browser interactions with Playwright.
 
-\- Managing environment variables and keeping private configuration out of a public GitHub repository.
+- Managing environment variables and keeping private configuration out of a public GitHub repository.
 
-\- Debugging issues across multiple services rather than looking at each component in isolation.
+- Debugging issues across multiple services rather than looking at each component in isolation.
 
 
 
@@ -566,7 +566,7 @@ One of the more interesting parts was getting all the separate components to com
 
 
 
-\## Project structure
+## Project structure
 
 
 
@@ -574,57 +574,57 @@ One of the more interesting parts was getting all the separate components to com
 
 avish-ai/
 
-├── app.py
+â”œâ”€â”€ app.py
 
-├── whatsapp.py
+â”œâ”€â”€ whatsapp.py
 
-├── index.html
+â”œâ”€â”€ index.html
 
-├── script.js
+â”œâ”€â”€ script.js
 
-├── style.css
+â”œâ”€â”€ style.css
 
-├── requirements.txt
+â”œâ”€â”€ requirements.txt
 
-├── .env.example
+â”œâ”€â”€ .env.example
 
-├── config.example.js
+â”œâ”€â”€ config.example.js
 
-├── .gitignore
+â”œâ”€â”€ .gitignore
 
-└── README.md
+â””â”€â”€ README.md
 
 ```
 
 
 
-\## Running the project
+## Running the project
 
 
 
-\### Requirements
+### Requirements
 
 
 
-\- Windows
+- Windows
 
-\- Python 3.10 or later
+- Python 3.10 or later
 
-\- Git
+- Git
 
-\- Docker Desktop
+- Docker Desktop
 
-\- n8n
+- n8n
 
-\- LM Studio
+- LM Studio
 
-\- A compatible local language model
+- A compatible local language model
 
-\- A WhatsApp account
+- A WhatsApp account
 
 
 
-\### 1. Clone the repository
+### 1. Clone the repository
 
 
 
@@ -638,7 +638,7 @@ cd avish-ai
 
 
 
-\### 2. Set up Python
+### 2. Set up Python
 
 
 
@@ -656,7 +656,7 @@ python -m playwright install chromium
 
 
 
-\### 3. Configure environment variables
+### 3. Configure environment variables
 
 
 
@@ -690,7 +690,7 @@ Generate a strong random token. The same token must be configured in the n8n HTT
 
 
 
-\### 4. Configure the website
+### 4. Configure the website
 
 
 
@@ -710,7 +710,7 @@ Edit `config.js` and enter your n8n Production Webhook URL.
 
 
 
-\### 5. Set up LM Studio
+### 5. Set up LM Studio
 
 
 
@@ -728,7 +728,7 @@ When n8n runs inside Docker Desktop, use `host.docker.internal` to reach service
 
 
 
-\### 6. Set up n8n
+### 6. Set up n8n
 
 
 
@@ -750,7 +750,7 @@ Configure the Flask request:
 
 
 
-\*\*URL\*\*
+**URL**
 
 
 
@@ -762,11 +762,11 @@ http://host.docker.internal:5000/receive
 
 
 
-\*\*Method:\*\* POST
+**Method:** POST
 
 
 
-\*\*Header\*\*
+**Header**
 
 
 
@@ -778,7 +778,7 @@ Authorization: Bearer YOUR\_RANDOM\_SECRET\_TOKEN
 
 
 
-\*\*JSON body\*\*
+**JSON body**
 
 
 
@@ -798,7 +798,7 @@ Replace `GENERATED\_REPLY` with the generated response from your workflow.
 
 
 
-\### 7. Start the Python backend
+### 7. Start the Python backend
 
 
 
@@ -826,7 +826,7 @@ http://localhost:5000/health
 
 
 
-\### 8. Start the website
+### 8. Start the website
 
 
 
@@ -858,7 +858,7 @@ Make sure LM Studio, Docker Desktop, n8n, and the Flask backend are running.
 
 
 
-\## A small safety feature
+## A small safety feature
 
 
 
@@ -866,31 +866,31 @@ I deliberately made the WhatsApp automation stop at the message composer.
 
 
 
-The generated response is typed into WhatsApp Web, but it is \*\*not automatically sent\*\*. I wanted to keep a human in the loop so I can review the response before deciding whether to send it.
+The generated response is typed into WhatsApp Web, but it is **not automatically sent**. I wanted to keep a human in the loop so I can review the response before deciding whether to send it.
 
 
 
-\## Security
+## Security
 
 
 
-\- Private environment variables are stored in `.env`.
+- Private environment variables are stored in `.env`.
 
-\- The personal website configuration is stored in `config.js`.
+- The personal website configuration is stored in `config.js`.
 
-\- Both files are excluded through `.gitignore`.
+- Both files are excluded through `.gitignore`.
 
-\- WhatsApp browser profiles and authentication sessions are not included in the repository.
+- WhatsApp browser profiles and authentication sessions are not included in the repository.
 
-\- API tokens and credentials should never be committed.
+- API tokens and credentials should never be committed.
 
-\- The Flask development server is intended for local use and should not be exposed directly to the public internet.
-
-
+- The Flask development server is intended for local use and should not be exposed directly to the public internet.
 
 
 
-\## License
+
+
+## License
 
 
 
