@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Avish AI</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="app">
+
+        <header class="header">
+            <div class="logo">
+                <span>AI</span>
+            </div>
+
+            <div>
+                <h1>Avish AI</h1>
+                <p>Definitely a real AI website, Trust.</p>
+            </div>
+        </header>
+
+
+        <section class="card">
+
+            <label for="question">
+                What do you need help with?
+            </label>
+
+            <textarea
+                id="question"
+                placeholder="e.g. My computer keeps making a weird noise..."
+                rows="4"
+            ></textarea>
+
+            <div class="input-footer">
+
+                <span class="hint">
+                    Press Enter to get a 100% real AI response
+                </span>
+
+                <button id="trollButton">
+                    Submit
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <section id="loading" class="loading hidden">
+
+            <div class="dots">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <span>Consulting the questionable intelligence...</span>
+
+        </section>
+
+
+        <section id="result" class="result hidden">
+
+            <div class="result-header">
+                <h2>Your message</h2>
+
+                <button id="copyButton">
+                    Copy
+                </button>
+            </div>
+
+            <div id="reply" class="reply"></div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        Powered by n8n + Gemma + questionable decisions
+    </footer>
+
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>

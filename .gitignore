@@ -1,0 +1,35 @@
+﻿# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# WhatsApp browser session — NEVER publish this
+whatsapp_profile/
+playwright_profile/
+user_data/
+browser_data/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+*credentials*.json
+
+# Backups and temporary files
+*.backup
+*.bak
+*.log
+*.tmp
+
+# Local development
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Personal website configuration
+config.js
