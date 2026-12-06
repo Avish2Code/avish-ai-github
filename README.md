@@ -50,7 +50,7 @@ I can review the response and decide whether to send it myself.
 
 
 
-In other words, it lets me outsource questionable advice to an AI pretending to be my friend.
+In other words, it lets me outsource questionable advice from my friend as an AI response
 
 
 
